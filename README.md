@@ -31,7 +31,7 @@ A fully functional e-commerce website for selling pure mustard oil.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Srabon444/tahkik-ghanibari.git
+   git clone https://github.com/ashrafulsh/tahkik-ghanibari.git
    cd tahkik-ghanibari
    ```
 
